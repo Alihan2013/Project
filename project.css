@@ -1,0 +1,32 @@
+.header {
+    background-color: #FBF8FF;
+    width: 1280px;
+    height: 68px;
+    display: flex;
+    align-items: center;
+    gap: 370.24px;
+}
+
+.ssss {
+    color: #4352A5;
+    display: flex;
+    gap: 48px;
+
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    
+}
+
+.nav a {
+    color: #454651;
+    width: 51.39px;
+    height: 19.59px;
+    text-decoration: none;
+}
+
+.nav a:hover {
+    color: #5856d6;
+}
